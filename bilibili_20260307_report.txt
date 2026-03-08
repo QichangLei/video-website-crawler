@@ -1,0 +1,88 @@
+Bilibili Trend Report — 2026-03-07
+============================================================
+
+## 1. Top Themes & Topics
+
+Emotional/Family content dominates:
+- "一声妈妈，一生妈妈" (8M views) and "非得今儿个走啊" (5.2M views) top the list
+  with deeply emotional family themes.
+
+Geopolitics — Iran crisis:
+- "死后封神，伊朗彻底失控" (#16, 1.67M views)
+- "伊朗局势影响开始外溢" (#13, 968K views)
+- "圆脸X小外：伊朗人在线锐评美以入侵" (#23, 1.89M views)
+- This is clearly the dominant news topic of the moment.
+
+Pets:
+- "我好像买到了一只星期猫" (#4, 5.1M views, 782K likes) — one of the highest like
+  rates on the entire list.
+
+New Energy Vehicles (NEV):
+- Two videos (#3, #5) covering EV brands like Lotus/莲花 reflect ongoing intense
+  Chinese consumer interest in the NEV market.
+
+------------------------------------------------------------
+
+## 2. Popular Content Formats
+
+Format                          Examples
+------                          --------
+Short emotional/daily vlogs     #2, #9, #25
+News/commentary (时事)           #13, #16, #23
+Gaming (单机/手游)               #14, #15, #30
+Tech/gadget reviews             #18 (影视飓风 — 100g gold phone case)
+Animation/手书                  #20, #26, #27
+Documentary/纪录片              #10 (守护解放西 S2)
+Comedy sketches (搞笑)          #1, #11, #21, #28
+
+------------------------------------------------------------
+
+## 3. Notable Creators
+
+- 影视飓风 (#18, 2.9M views) — top tech channel, consistently strong
+- 哔哩哔哩纪录片 (#10) — official Bilibili channel, 守护解放西 documentary performing well
+- 老番茄 (#15) — veteran gaming creator, still pulling 786K views
+- 贪吃的小咪 (#4) — cat content creator with exceptional like-to-view ratio (15.2%)
+
+------------------------------------------------------------
+
+## 4. Engagement Standouts
+
+Video                           Views   Likes   Like Rate
+-----                           -----   -----   ---------
+我好像买到了一只星期猫           5.1M    782K    15.2%
+不该让爷爷看b站的                2.8M    381K    13.5%
+爱在一生中占多少百分比           2.6M    401K    15.2%
+天大地大都是朋友                 884K    137K    15.5%  ← highest
+一声妈妈，一生妈妈               8M      523K    6.5%
+
+Note: "爱在一生中占多少百分比" (#17) has 128K coins — unusually high paid engagement,
+suggesting a very loyal fanbase.
+
+------------------------------------------------------------
+
+## 5. Current Hot Topics (from hot search keywords)
+
+- GALA vs Ruler       — League of Legends esports matchup
+- TES主教练道歉        — TES coach controversy/apology
+- F1揭幕战排位赛       — F1 season opener qualifying
+- 凯尔特人大胜独行侠   — NBA: Celtics beat Mavericks
+- 伊朗局势             — Iran geopolitical crisis (US/Israel)
+- 26多省联考救急包      — Multi-province college exam prep trending
+- 杀戮尖塔2            — Slay the Spire 2 gaming buzz
+
+------------------------------------------------------------
+
+## 6. Summary
+
+Today on Bilibili, emotional family content and the Iran geopolitical crisis are the
+two dominant forces. Heartfelt videos about parent-child relationships are racking up
+tens of millions of views with high share rates, reflecting a culture of emotional
+resonance-sharing. Simultaneously, three separate commentary videos on the
+Iran-US-Israel situation show strong political awareness among Chinese viewers.
+Esports (LoL, TES drama) and F1's season opener are driving hot searches, while the
+gaming world is buzzing over Slay the Spire 2. Pet content and tech reviews remain
+evergreen pillars of the platform.
+
+============================================================
+Raw data: bilibili_20260307_raw.json
